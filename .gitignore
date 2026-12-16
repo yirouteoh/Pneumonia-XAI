@@ -16,10 +16,3 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Duplicate visual outputs
-outputs/*.png
-outputs/**/*.png
-outputs/*.jpg
-outputs/**/*.jpg
-outputs/*.jpeg
-outputs/**/*.jpeg
