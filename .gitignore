@@ -1,0 +1,25 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Dataset
+data/
+__MACOSX/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Duplicate visual outputs
+outputs/*.png
+outputs/**/*.png
+outputs/*.jpg
+outputs/**/*.jpg
+outputs/*.jpeg
+outputs/**/*.jpeg

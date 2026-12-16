@@ -1,0 +1,5 @@
+category,image_index,actual_class,predicted_class,prediction_result,prediction_confidence,gradcam_method,lime_method,lime_local_fidelity,gradcam_output,lime_output
+TP,234,PNEUMONIA,PNEUMONIA,Correct,0.9908798933029175,Grad-CAM,LIME,0.29655808507479053,outputs\gradcam\VGG16_GradCAM_TP.png,VGG16_LIME_TP.png
+TN,1,NORMAL,NORMAL,Correct,0.9215759038925171,Grad-CAM,LIME,0.4442684408260451,outputs\gradcam\VGG16_GradCAM_TN.png,VGG16_LIME_TN.png
+FP,0,NORMAL,PNEUMONIA,Incorrect,0.8366569876670837,Grad-CAM,LIME,0.2981232285277873,outputs\gradcam\VGG16_GradCAM_FP.png,VGG16_LIME_FP.png
+FN,282,PNEUMONIA,NORMAL,Incorrect,0.9622101783752441,Grad-CAM,LIME,0.39524157184363484,outputs\gradcam\VGG16_GradCAM_FN.png,VGG16_LIME_FN.png

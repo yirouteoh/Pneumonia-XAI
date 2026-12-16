@@ -1,0 +1,12 @@
+{
+    "model": "VGG16",
+    "method": "LIME",
+    "random_seed": 42,
+    "num_samples": 1500,
+    "num_segments": 100,
+    "num_features": 15,
+    "batch_size": 16,
+    "image_size": 224,
+    "explained_class": "Predicted class",
+    "normalization": "ImageNet"
+}
