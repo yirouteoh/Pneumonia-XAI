@@ -133,7 +133,7 @@ The best checkpoint was selected using validation F1-score. When the F1-score di
 
 ## Test confusion matrices
 
-### CustomCNN
+### CustomCNN.
 
 ![CustomCNN test confusion matrix](outputs/plots/CustomCNN_test_confusion_matrix.png)
 
